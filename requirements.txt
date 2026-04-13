@@ -1,4 +1,4 @@
 python-dotenv==0.14.0
 lenses==1.0.0
-pytest==6.0.1
+pytest==9.0.3
 typing-extensions==3.7.4.3
